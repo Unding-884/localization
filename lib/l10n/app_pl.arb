@@ -1,0 +1,28 @@
+{
+  "appTitle": "Mój Sklep",
+  "productsTab": "Produkty",
+  "settingsTab": "Ustawienia",
+  "language": "Język",
+  "selectLanguage": "Wybierz język",
+  "products": "Produkty",
+  "total": "Razem",
+  "sum": "Suma",
+
+  "addedDate": "Dodano: {date}",
+
+  "itemsCount": "{count, plural, =0{Brak produktów} =1{1 produkt} few{{count} produkty} many{{count} produktów} other{{count} produktów}}",
+
+  "shirt": "Koszulka",
+  "shoes": "Buty",
+
+  "save": "Zapisz",
+  "cancel": "Anuluj",
+  "delete": "Usuń",
+  "edit": "Edytuj",
+  "add": "Dodaj",
+
+  "availableLanguages": "Dostępne języki",
+  "languageChanged": "Zmieniono język",
+  "welcome": "Witamy",
+  "loading": "Ładowanie..."
+}
